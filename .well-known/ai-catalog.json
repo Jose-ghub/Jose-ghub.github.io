@@ -1,0 +1,10 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:jose-ghub.github.io:mcp:sp500-earnings-consensus",
+      "type": "application/mcp-server-card+json",
+      "url": "https://dlgysxiugjzknyoqycwp.supabase.co/functions/v1/mcp/server-card"
+    }
+  ]
+}
